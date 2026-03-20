@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=SOCManagement
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+comment2.params=q\ s\ queueName
+comment2.target=void\ processBatch(java.util.Queue,\ java.util.Stack,\ java.lang.String)
+comment3.params=label\ queue
+comment3.target=void\ displayQueue(java.lang.String,\ java.util.Queue)
+numComments=4

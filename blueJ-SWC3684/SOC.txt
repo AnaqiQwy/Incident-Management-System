@@ -1,0 +1,101 @@
+A001,Nur Syafiqah,Network Security,INC001,Phishing,2,2026-05-10,4.0,15000.00
+A001,Nur Syafiqah,Network Security,INC002,Ransomware,1,2026-05-10,12.5,55000.50
+A001,Nur Syafiqah,Network Security,INC003,DDoS,1,2026-05-11,8.0,30000.00
+A002,Ahmad Razif,Malware Analysis,INC004,Malware,3,2026-05-11,2.5,4500.00
+A002,Ahmad Razif,Malware Analysis,INC005,Data Breach,1,2026-05-12,24.0,120000.00
+A002,Ahmad Razif,Malware Analysis,INC006,Phishing,4,2026-05-12,1.5,500.00
+A002,Ahmad Razif,Malware Analysis,INC007,Unauthorized Access,2,2026-05-13,5.0,22000.00
+A003,Lim Wei Xian,Digital Forensics,INC008,Malware,5,2026-05-13,1.0,200.00
+A003,Lim Wei Xian,Digital Forensics,INC009,Ransomware,1,2026-05-14,18.0,85000.00
+A004,Priya Nair,SIEM Monitoring,INC010,DDoS,2,2026-05-14,6.5,12500.00
+A004,Priya Nair,SIEM Monitoring,INC011,SQL Injection,1,2026-05-15,10.0,45000.00
+A004,Priya Nair,SIEM Monitoring,INC012,Phishing,3,2026-05-15,3.0,3500.00
+A005,Hafiz Zulkifli,Network Security,INC013,Insider Threat,1,2026-05-16,15.0,95000.00
+A005,Hafiz Zulkifli,Network Security,INC014,DDoS,4,2026-05-16,2.0,1500.00
+A005,Hafiz Zulkifli,Network Security,INC015,Malware,2,2026-05-17,5.5,18000.00
+A006,Siti Aisyah,Malware Analysis,INC016,Data Breach,1,2026-05-17,36.0,250000.00
+A006,Siti Aisyah,Malware Analysis,INC017,Phishing,5,2026-05-18,0.5,100.00
+A007,Kevin Tan,Digital Forensics,INC018,Ransomware,2,2026-05-18,9.0,35000.00
+A007,Kevin Tan,Digital Forensics,INC019,DDoS,3,2026-05-19,4.5,7000.00
+A007,Kevin Tan,Digital Forensics,INC020,Brute Force,2,2026-05-19,7.0,12000.00
+A007,Kevin Tan,Digital Forensics,INC021,Malware,1,2026-05-20,14.0,60000.00
+A008,Nurul Huda,SIEM Monitoring,INC022,Phishing,3,2026-05-20,2.0,2500.00
+A008,Nurul Huda,SIEM Monitoring,INC023,Data Breach,1,2026-05-21,48.0,500000.00
+A008,Nurul Huda,SIEM Monitoring,INC024,DDoS,2,2026-05-21,5.0,11000.00
+A009,Daniel Chong,Network Security,INC025,SQL Injection,3,2026-05-22,6.0,9000.00
+A009,Daniel Chong,Network Security,INC026,Ransomware,1,2026-05-22,20.0,95000.00
+A010,Zarina Hamid,Malware Analysis,INC027,Phishing,4,2026-05-23,1.0,300.00
+A010,Zarina Hamid,Malware Analysis,INC028,Malware,2,2026-05-23,4.0,14000.00
+A010,Zarina Hamid,Malware Analysis,INC029,Unauthorized Access,1,2026-05-24,11.0,40000.00
+A011,Amirul Faris,Digital Forensics,INC030,DDoS,5,2026-05-24,0.5,50.00
+A011,Amirul Faris,Digital Forensics,INC031,Insider Threat,1,2026-05-25,16.0,110000.00
+A011,Amirul Faris,Digital Forensics,INC032,Phishing,2,2026-05-25,3.5,6000.00
+A011,Amirul Faris,Digital Forensics,INC033,Data Breach,1,2026-05-26,40.0,320000.00
+A011,Amirul Faris,Digital Forensics,INC034,Malware,3,2026-05-26,3.0,5500.00
+A012,Jasmine Ooi,SIEM Monitoring,INC035,SQL Injection,2,2026-05-27,7.0,13000.00
+A012,Jasmine Ooi,SIEM Monitoring,INC036,Ransomware,1,2026-05-27,22.0,150000.00
+A012,Jasmine Ooi,SIEM Monitoring,INC037,DDoS,4,2026-05-28,2.0,1200.00
+A012,Jasmine Ooi,SIEM Monitoring,INC038,Phishing,3,2026-05-28,2.5,4000.00
+A013,Mohd Azlan,Network Security,INC039,Brute Force,1,2026-05-29,9.5,28000.00
+A013,Mohd Azlan,Network Security,INC040,Malware,2,2026-05-29,5.0,17500.00
+A013,Mohd Azlan,Network Security,INC041,Data Breach,1,2026-05-30,30.0,210000.00
+A013,Mohd Azlan,Network Security,INC042,Phishing,5,2026-05-30,1.0,150.00
+A013,Mohd Azlan,Network Security,INC043,DDoS,2,2026-05-31,8.0,19000.00
+A013,Mohd Azlan,Network Security,INC044,Ransomware,1,2026-05-31,15.0,72000.00
+A014,Farah Liyana,Malware Analysis,INC045,SQL Injection,3,2026-06-01,4.5,8500.00
+A014,Farah Liyana,Malware Analysis,INC046,Malware,2,2026-06-01,6.0,20000.00
+A015,Bryan Lee,Digital Forensics,INC047,Insider Threat,1,2026-06-02,12.0,65000.00
+A015,Bryan Lee,Digital Forensics,INC048,Phishing,4,2026-06-02,2.0,800.00
+A015,Bryan Lee,Digital Forensics,INC049,DDoS,1,2026-06-03,10.0,45000.00
+A015,Bryan Lee,Digital Forensics,INC050,Data Breach,2,2026-06-03,14.0,55000.00
+A015,Bryan Lee,Digital Forensics,INC051,Brute Force,3,2026-06-04,5.0,6000.00
+A016,Noraini Saad,SIEM Monitoring,INC052,Ransomware,1,2026-06-04,19.0,98000.00
+A016,Noraini Saad,SIEM Monitoring,INC053,Malware,5,2026-06-05,1.5,300.00
+A016,Noraini Saad,SIEM Monitoring,INC054,Phishing,2,2026-06-05,4.0,12500.00
+A017,Izzat Hakim,Network Security,INC055,SQL Injection,1,2026-06-06,11.0,48000.00
+A017,Izzat Hakim,Network Security,INC056,DDoS,3,2026-06-06,3.5,5000.00
+A017,Izzat Hakim,Network Security,INC057,Data Breach,1,2026-06-07,28.0,180000.00
+A017,Izzat Hakim,Network Security,INC058,Unauthorized Access,2,2026-06-07,7.5,24000.00
+A018,Carmen Wong,Malware Analysis,INC059,Malware,4,2026-06-08,2.0,1100.00
+A018,Carmen Wong,Malware Analysis,INC060,Ransomware,1,2026-06-08,24.0,200000.00
+A019,Suresh Kumar,Digital Forensics,INC061,Phishing,3,2026-06-09,3.0,4200.00
+A019,Suresh Kumar,Digital Forensics,INC062,Insider Threat,1,2026-06-09,14.5,88000.00
+A019,Suresh Kumar,Digital Forensics,INC063,DDoS,2,2026-06-10,6.0,13500.00
+A019,Suresh Kumar,Digital Forensics,INC064,SQL Injection,1,2026-06-10,9.0,38000.00
+A019,Suresh Kumar,Digital Forensics,INC065,Malware,2,2026-06-11,5.0,16000.00
+A019,Suresh Kumar,Digital Forensics,INC066,Data Breach,1,2026-06-11,32.0,275000.00
+A020,Hidayah Azmi,SIEM Monitoring,INC067,Phishing,5,2026-06-12,0.5,50.00
+A020,Hidayah Azmi,SIEM Monitoring,INC068,Ransomware,2,2026-06-12,8.5,32000.00
+A021,Rajan Pillai,Network Security,INC069,DDoS,3,2026-06-13,4.0,6500.00
+A021,Rajan Pillai,Network Security,INC070,Brute Force,1,2026-06-13,7.5,29000.00
+A021,Rajan Pillai,Network Security,INC071,Malware,1,2026-06-14,13.0,58000.00
+A022,Melissa Yong,Malware Analysis,INC072,Phishing,4,2026-06-14,1.5,450.00
+A022,Melissa Yong,Malware Analysis,INC073,Data Breach,1,2026-06-15,42.0,450000.00
+A022,Melissa Yong,Malware Analysis,INC074,DDoS,2,2026-06-15,5.5,14500.00
+A022,Melissa Yong,Malware Analysis,INC075,SQL Injection,3,2026-06-16,6.5,9500.00
+A022,Melissa Yong,Malware Analysis,INC076,Ransomware,1,2026-06-16,21.0,115000.00
+A023,Zamri Ismail,Digital Forensics,INC077,Phishing,2,2026-06-17,3.0,8000.00
+A023,Zamri Ismail,Digital Forensics,INC078,Malware,5,2026-06-17,1.0,150.00
+A024,Nabilah Roslan,SIEM Monitoring,INC079,Unauthorized Access,1,2026-06-18,10.0,42000.00
+A024,Nabilah Roslan,SIEM Monitoring,INC080,DDoS,4,2026-06-18,2.5,1800.00
+A024,Nabilah Roslan,SIEM Monitoring,INC081,Insider Threat,1,2026-06-19,17.0,120000.00
+A024,Nabilah Roslan,SIEM Monitoring,INC082,Phishing,3,2026-06-19,2.5,3800.00
+A025,Jordan Khoo,Network Security,INC083,Data Breach,1,2026-06-20,38.0,310000.00
+A025,Jordan Khoo,Network Security,INC084,Malware,2,2026-06-20,4.5,19000.00
+A025,Jordan Khoo,Network Security,INC085,SQL Injection,2,2026-06-21,8.0,21000.00
+A026,Elsa Chin,Malware Analysis,INC086,Ransomware,1,2026-06-21,25.0,185000.00
+A026,Elsa Chin,Malware Analysis,INC087,DDoS,3,2026-06-22,4.0,7200.00
+A027,Farhan Idris,Digital Forensics,INC088,Phishing,5,2026-06-22,0.5,100.00
+A027,Farhan Idris,Digital Forensics,INC089,Brute Force,1,2026-06-23,9.0,33000.00
+A027,Farhan Idris,Digital Forensics,INC090,Malware,2,2026-06-23,6.5,25000.00
+A027,Farhan Idris,Digital Forensics,INC091,Data Breach,1,2026-06-24,45.0,600000.00
+A027,Farhan Idris,Digital Forensics,INC092,Phishing,4,2026-06-24,2.0,900.00
+A028,Azlinda Bakar,SIEM Monitoring,INC093,DDoS,2,2026-06-25,7.0,16500.00
+A028,Azlinda Bakar,SIEM Monitoring,INC094,Ransomware,1,2026-06-25,16.0,78000.00
+A028,Azlinda Bakar,SIEM Monitoring,INC095,SQL Injection,3,2026-06-26,5.0,10500.00
+A029,Teoh Boon Huat,Network Security,INC096,Malware,1,2026-06-26,11.5,52000.00
+A029,Teoh Boon Huat,Network Security,INC097,Insider Threat,2,2026-06-27,13.0,60000.00
+A029,Teoh Boon Huat,Network Security,INC098,Phishing,5,2026-06-27,1.0,200.00
+A030,Suraya Mahmud,Malware Analysis,INC099,DDoS,1,2026-06-28,12.0,49000.00
+A030,Suraya Mahmud,Malware Analysis,INC100,Data Breach,1,2026-06-28,50.0,750000.00
+ 
